@@ -9,7 +9,7 @@ https://github.com/compufox/with-user-abort/pull/7 is merged.
 
 |---------+-----------------------------------------------------|
 | source  | git:https://github.com/compufox/with-user-abort.git |
-| commit  | a3db02e                                             |
+| commit  | 0000000                                             |
 | systems | with-user-abort                                     |
 |---------+-----------------------------------------------------|
 
