@@ -2,9 +2,14 @@
 
 provides a nice, portable way to capture user-interrupt signals in lisp
 
+This package is the upstream source below plus a temporary patch,
+=egcl.patch=, that adds Evergreen Common Lisp (EGCL) support.
+=prep.sh= applies it before packaging.  Remove both once
+https://github.com/compufox/with-user-abort/pull/7 is merged.
+
 |---------+-----------------------------------------------------|
 | source  | git:https://github.com/compufox/with-user-abort.git |
-| commit  | a3db02e                                             |
+| commit  | 0000000                                             |
 | systems | with-user-abort                                     |
 |---------+-----------------------------------------------------|
 

@@ -1,0 +1,24 @@
+From 7f75444e814b9579f2c892a372f6f3231b2258a8 Mon Sep 17 00:00:00 2001
+From: Anthony Green <green@moxielogic.com>
+Date: Wed, 23 Dec 2026 07:39:08 -0500
+Subject: [PATCH] Add support for Evergreen Common Lisp (EGCL)
+
+---
+ main.lisp | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/main.lisp b/main.lisp
+index 7f187f7..3bec9c8 100644
+--- a/main.lisp
++++ b/main.lisp
+@@ -8,6 +8,7 @@
+      #+ccl ccl:interrupt-signal-condition
+      #+clisp system::simple-interrupt-condition
+      #+ecl ext:interactive-interrupt
++     #+egcl egcl-ext:interrupt-condition
+      #+allegro excl:interrupt-signal
+      #+lispworks conditions:keyboard-break)))
+ 
+-- 
+2.56.1
+
